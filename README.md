@@ -1,5 +1,9 @@
 # Magicap
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1456196622.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872082237&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 Magicap 是面向 Android Root 设备的网络抓包模块，将设备独立证书、HTTP/HTTPS 解密代理、会话观察、请求重放与 MCP 自动化接口整合到同一套工具中。
 
 当前版本为 **v0.2.1**，提供显式代理与按应用 UID 的透明抓包。模块将本机 CA 加入平台信任库，并在抓包期间刷新所选应用的证书挂载。Android 16 / KernelSU 已完成淘宝与微信实机验证，具体范围见 [验证记录](VERIFICATION.md)。
